@@ -78,9 +78,12 @@ Other functions: `secret(length, alphabet)` for custom secrets, `randomInt(min, 
 After deployment, convert the project to a template:
 
 1. Project Settings → Generate template from project
-2. In the template composer, set `AUTHENTICATION_API_KEY` to `${{secret(64, "abcdef0123456789")}}` so it auto-generates on deploy
-3. Add descriptions for variables (shown to users)
-4. Publish via the template flow
+2. In the template composer, for the Evolution API service:
+   - **Settings → Networking** → Enable **Public Networking** (HTTP) so the domain is auto-generated when users deploy
+   - Evolution API listens on port 8080; Railway proxies to it (public URL uses HTTPS on 443)
+3. Set `AUTHENTICATION_API_KEY` to `${{secret(64, "abcdef0123456789")}}` so it auto-generates on deploy
+4. Add descriptions for variables (shown to users)
+5. Publish via the template flow
 
 ## Environment Variables
 
