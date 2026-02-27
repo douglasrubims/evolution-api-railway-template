@@ -1,5 +1,7 @@
 # Evolution API Railway Template
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/vArFEN?referralCode=9uHSFr&utm_medium=integration&utm_source=template&utm_campaign=generic)
+
 Railway deployment template for [Evolution API](https://github.com/EvolutionAPI/evolution-api), an open-source WhatsApp API built on Baileys.
 
 ## Overview
